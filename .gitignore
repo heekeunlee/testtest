@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.png
+align_data_50x50.csv
+.streamlit/secrets.toml
